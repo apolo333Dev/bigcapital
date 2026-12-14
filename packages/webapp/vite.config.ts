@@ -6,6 +6,9 @@ import fixReactVirtualized from 'esbuild-plugin-react-virtualized';
 
 const allowedEnvPrefixes = ['VITE_', 'REACT_APP_', 'PUBLIC_URL'];
 
+/**
+ * Extracts client-safe environment variables matching allowed prefixes.
+ */
 const pickClientEnv = (env: Record<string, string>) =>
   Object.keys(env).reduce<Record<string, string>>((acc, key) => {
     if (allowedEnvPrefixes.some((prefix) => key.startsWith(prefix))) {
@@ -15,6 +18,28 @@ const pickClientEnv = (env: Record<string, string>) =>
     return acc;
   }, {});
 
+/**
+ * Resolves white-label HTML placeholders with environment values or AURUM OS defaults.
+ */
+const htmlBrandingPlugin = (env: Record<string, string>): PluginOption => {
+  const appName =
+    env.VITE_APP_NAME || process.env.VITE_APP_NAME || 'AURUM OS Financial';
+  const defaultLocale =
+    env.VITE_DEFAULT_LOCALE || process.env.VITE_DEFAULT_LOCALE || 'pt';
+
+  return {
+    name: 'html-branding-transform',
+    /**
+     * Replaces white-label tokens inside index.html during serve and build.
+     */
+    transformIndexHtml(html) {
+      return html
+        .replace(/%VITE_APP_NAME%/g, appName)
+        .replace(/%VITE_DEFAULT_LOCALE%/g, defaultLocale);
+    },
+  };
+};
+
 // https://vitejs.dev/config/
 export default defineConfig(({ mode }) => {
   const rootDir = __dirname;
@@ -22,6 +47,7 @@ export default defineConfig(({ mode }) => {
   const clientEnv = pickClientEnv(env);
   const port = Number(env.PORT) || 4000;
   const plugins: PluginOption[] = [
+    htmlBrandingPlugin(env),
     react(),
     legacy({
       targets: ['defaults', 'not IE 11'],

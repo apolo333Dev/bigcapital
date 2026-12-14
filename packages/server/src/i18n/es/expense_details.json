@@ -1,0 +1,17 @@
+{
+  "sheet_name": "Detalle de gastos",
+  "date": "Fecha",
+  "transactionType": "Tipo de transacción",
+  "transactionNumber": "Número de transacción",
+  "referenceNumber": "N.º de referencia",
+  "category": "Categoría",
+  "paidThrough": "Pagado mediante",
+  "amount": "Importe",
+  "total": "Total",
+  "all_dates": "Todas las fechas",
+  "date_range": "Del {fromDate} al {toDate}",
+  "from_date": "Desde {fromDate}",
+  "to_date": "Hasta {toDate}",
+  "invalid_range": "La fecha de finalización debe ser igual o posterior a la fecha de inicio.",
+  "filename": "detalle-de-gastos"
+}

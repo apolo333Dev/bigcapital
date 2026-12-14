@@ -1,0 +1,6 @@
+{
+  "admin.name": "Administrador",
+  "admin.desc": "Acceso sin restricciones a todos los módulos.",
+  "staff.name": "Personal",
+  "staff.desc": "Acceso a todos los módulos excepto informes, configuración y contabilidad."
+}

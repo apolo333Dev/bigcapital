@@ -1,0 +1,16 @@
+{
+  "sheet_name": "Relatório de Detalhes de Lotes",
+  "item_name": "Nome do Artigo",
+  "batch_number": "Número do Lote",
+  "batch_ref": "Ref. do Lote",
+  "batch_status": "Estado do Lote",
+  "manufactured_date": "Data de Fabrico",
+  "expiry_date": "Data de Validade",
+  "quantity_in": "Quantidade de Entrada",
+  "quantity_out": "Quantidade de Saída",
+  "quantity_on_hand": "Quantidade Disponível",
+  "status_active": "Ativo",
+  "status_expiring_soon": "A Expirar em Breve",
+  "status_expired": "Expirado",
+  "status_depleted": "Esgotado"
+}

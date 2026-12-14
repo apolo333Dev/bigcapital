@@ -1,0 +1,12 @@
+{
+  "previoud_period_date": "{date} (PA)",
+  "previous_period_percentage": "% Variación (PA)",
+  "previous_period_change": "Variación (PA)",
+  "previous_year_date": "{date} (AA)",
+  "previous_year_change": "Variación (AA)",
+  "previous_year_percentage": "% Variación (AA)",
+  "from_date": "Desde",
+  "to_date": "Hasta",
+  "as_date": "Al",
+  "total_row": "Total {value}"
+}

@@ -1,19 +1,25 @@
-[data-icon='bigcapital'] {
+[data-icon='bigcapital'],
+[data-icon='mini-bigcapital'] {
   path {
-    fill: #004dd0;
+    fill: #c5a059;
   }
-  .path-1,
-  .path-13 {
-    fill: #2d95fd;
+  .path-2 {
+    fill: #e6c983;
+  }
+  .path-3 {
+    fill: #9a7838;
   }
 }
 
 .bigcapital--alt {
   svg {
     path,
-    .path-13,
-    .path-1 {
-      fill: #fff;
+    .path-1,
+    .path-3 {
+      fill: #c5a059;
+    }
+    .path-2 {
+      fill: #f3dfac;
     }
   }
 }

@@ -1,0 +1,9 @@
+{
+  "sheet_name": "Resumen de obligaciones fiscales sobre ventas",
+  "total": "Total",
+  "tax_name": "Nombre del impuesto",
+  "tax_percentage": "Porcentaje de impuesto",
+  "taxable_amount": "Base imponible",
+  "collected_tax": "Impuesto recaudado",
+  "tax_amount": "Importe del impuesto"
+}

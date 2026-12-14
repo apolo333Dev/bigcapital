@@ -1,0 +1,6 @@
+{
+  "field.date": "Fecha de transferencia",
+  "field.transaction_number": "N.º de transacción",
+  "field.status": "Estado",
+  "field.created_at": "Fecha de creación"
+}

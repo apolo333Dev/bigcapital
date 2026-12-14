@@ -1,0 +1,19 @@
+{
+  "field.vendor": "Fornecedor",
+  "field.payment_date": "Data de Pagamento",
+  "field.payment_number": "N.º de Pagamento",
+  "field.payment_account": "Conta de Pagamento",
+  "field.exchange_rate": "Taxa de Câmbio",
+  "field.note": "Nota",
+  "field.reference": "Referência",
+  "field.entries": "Linhas",
+  "field.entries.bill": "Fatura de Compra",
+  "field.entries.payment_amount": "Montante do Pagamento",
+  "field.amount": "Montante",
+  "field.due_amount": "Montante em Dívida",
+  "field.reference_no": "N.º de Referência",
+  "field.description": "Descrição",
+  "field.created_at": "Criado em",
+  "field.payment_number_hint": "O número de pagamento deve ser único.",
+  "field.bill_hint": "Corresponde ao número da fatura de compra."
+}

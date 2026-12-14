@@ -1,0 +1,17 @@
+{
+  "sheet_name": "Estado de resultados",
+  "income": "Ingresos",
+  "cost_of_sales": "Costo de ventas",
+  "gross_profit": "BENEFICIO BRUTO",
+  "expenses": "Gastos",
+  "net_operating_income": "RESULTADO OPERATIVO NETO",
+  "other_income": "Otros ingresos",
+  "other_expenses": "Otros gastos",
+  "net_income": "RESULTADO NETO",
+  "account_name": "Nombre de la cuenta",
+  "total": "Total",
+  "percentage_of_income": "% de ingresos",
+  "percentage_of_expenses": "% de gastos",
+  "percentage_of_column": "% de la columna",
+  "percentage_of_row": "% de la fila"
+}

@@ -1,0 +1,14 @@
+{
+  "sheet_name": "Razão Geral",
+  "date": "Data",
+  "account_name": "Nome da Conta",
+  "transaction_type": "Tipo de Transação",
+  "transaction_number": "N.º de Transação",
+  "description": "Descrição",
+  "credit": "Crédito",
+  "debit": "Débito",
+  "amount": "Montante",
+  "running_balance": "Saldo Corrente",
+  "opening_balance": "Saldo Inicial",
+  "closing_balance_for": "Saldo final de {accountName}"
+}

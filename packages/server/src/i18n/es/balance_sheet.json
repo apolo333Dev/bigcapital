@@ -1,0 +1,22 @@
+{
+  "sheet_name": "Balance general",
+  "assets": "Activos",
+  "current_asset": "Activo circulante",
+  "cash_and_cash_equivalents": "Efectivo y equivalentes de efectivo",
+  "accounts_receivable": "Cuentas por cobrar",
+  "inventory": "Inventario",
+  "other_current_assets": "Otros activos circulantes",
+  "fixed_asset": "Activo fijo",
+  "non_current_assets": "Activos no corrientes",
+  "liabilities_and_equity": "Pasivos y patrimonio",
+  "liabilities": "Pasivos",
+  "current_liabilities": "Pasivos corrientes",
+  "long_term_liabilities": "Pasivos a largo plazo",
+  "non_current_liabilities": "Pasivos no corrientes",
+  "equity": "Patrimonio",
+  "net_income": "Resultado neto",
+  "account_name": "Nombre de la cuenta",
+  "total": "Total",
+  "percentage_of_column": "% de la columna",
+  "percentage_of_row": "% de la fila"
+}

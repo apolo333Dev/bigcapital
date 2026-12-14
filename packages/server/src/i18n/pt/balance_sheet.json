@@ -1,0 +1,22 @@
+{
+  "sheet_name": "Balanço",
+  "assets": "Ativo",
+  "current_asset": "Ativo Corrente",
+  "cash_and_cash_equivalents": "Caixa e equivalentes de caixa",
+  "accounts_receivable": "Contas a Receber",
+  "inventory": "Inventários",
+  "other_current_assets": "Outros ativos correntes",
+  "fixed_asset": "Ativo Fixo",
+  "non_current_assets": "Ativo Não Corrente",
+  "liabilities_and_equity": "Passivo e Capital Próprio",
+  "liabilities": "Passivo",
+  "current_liabilities": "Passivo Corrente",
+  "long_term_liabilities": "Passivo a Longo Prazo",
+  "non_current_liabilities": "Passivo Não Corrente",
+  "equity": "Capital Próprio",
+  "net_income": "Resultado Líquido",
+  "account_name": "Nome da conta",
+  "total": "Total",
+  "percentage_of_column": "% da Coluna",
+  "percentage_of_row": "% da Linha"
+}

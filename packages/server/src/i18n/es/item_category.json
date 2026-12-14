@@ -1,0 +1,6 @@
+{
+  "field.name": "Nombre",
+  "field.description": "Descripción",
+  "field.count": "Cantidad",
+  "field.created_at": "Fecha de creación"
+}

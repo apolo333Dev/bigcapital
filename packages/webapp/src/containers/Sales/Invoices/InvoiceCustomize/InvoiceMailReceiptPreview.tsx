@@ -2,6 +2,7 @@ import {
   InvoiceMailReceipt,
   InvoiceMailReceiptProps,
 } from './InvoiceMailReceipt';
+import { App } from '@/constants/app';
 
 export interface InvoiceMailReceiptPreviewProps
   extends Partial<InvoiceMailReceiptProps> {}
@@ -25,7 +26,7 @@ export function InvoiceMailReceiptPreview(
 ) {
   const propsWithDefaults = {
     message: receiptMessage,
-    companyName: 'Bigcapital Technology, Inc.',
+    companyName: App.company_name,
     total: '$1,000.00',
     invoiceNumber: 'INV-0001',
     dueDate: '2 Oct 2024',

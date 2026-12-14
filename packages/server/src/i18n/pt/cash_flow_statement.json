@@ -1,0 +1,18 @@
+{
+  "operating_activities": "ATIVIDADES OPERACIONAIS",
+  "net_income": "Resultado líquido",
+  "operating_accounts": "Ajustamentos ao resultado líquido por atividades operacionais.",
+  "net_cash_operating": "Fluxos de caixa líquidos das atividades operacionais",
+  "investment_activities": "ATIVIDADES DE INVESTIMENTO",
+  "net_cash_investing": "Fluxos de caixa líquidos das atividades de investimento",
+  "financial_activities": "ATIVIDADES DE FINANCIAMENTO",
+  "net_cash_financing": "Fluxos de caixa líquidos das atividades de financiamento",
+  "cash_beginning_period": "Caixa e equivalentes no início do período",
+  "net_cash_increase": "ACRÉSCIMO LÍQUIDO DE CAIXA NO PERÍODO",
+  "cash_end_period": "CAIXA E EQUIVALENTES NO FIM DO PERÍODO",
+  "account_name": "Nome da conta",
+  "total": "Total",
+  "sheet_name": "Demonstração de Fluxos de Caixa",
+  "from_date": "De",
+  "to_date": "Até"
+}

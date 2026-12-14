@@ -1,0 +1,15 @@
+{
+  "conditions.and": " e ",
+  "conditions.or": " ou ",
+  "conditions.field.amount": "Montante",
+  "conditions.field.description": "Descrição",
+  "conditions.field.payee": "Beneficiário",
+  "conditions.comparator.contains": "contém",
+  "conditions.comparator.equals": "é igual a",
+  "conditions.comparator.equal": "igual a",
+  "conditions.comparator.not_contains": "não contém",
+  "conditions.comparator.bigger": "maior que",
+  "conditions.comparator.bigger_or_equal": "maior ou igual a",
+  "conditions.comparator.smaller": "menor que",
+  "conditions.comparator.smaller_or_equal": "menor ou igual a"
+}

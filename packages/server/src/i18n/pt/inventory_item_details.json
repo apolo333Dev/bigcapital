@@ -1,0 +1,15 @@
+{
+  "sheet_name": "Detalhes de Artigo em Inventário",
+  "opening_balance": "Saldo inicial",
+  "closing_balance": "Saldo final",
+  "date": "Data",
+  "transaction_type": "Tipo de transação",
+  "transaction_number": "N.º de Transação",
+  "quantity": "Quantidade",
+  "rate": "Preço Unitário",
+  "total": "Total",
+  "value": "Valor",
+  "profit_margin": "Margem de Lucro",
+  "running_quantity": "Quantidade corrente",
+  "running_value": "Valor Corrente"
+}

@@ -1,0 +1,14 @@
+{
+  "customer_name": "Nome do cliente",
+  "vendor_name": "Nome do fornecedor",
+  "account_name": "Nome da Conta",
+  "reference_type": "Tipo de Referência",
+  "transaction_type": "Tipo de Transação",
+  "credit": "Crédito",
+  "debit": "Débito",
+  "running_balance": "Saldo Corrente",
+  "customers_sheet_name": "Transações por Clientes",
+  "vendors_sheet_name": "Transações por Fornecedor",
+  "opening_balance": "Saldo inicial",
+  "closing_balance": "Saldo final"
+}

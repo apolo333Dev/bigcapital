@@ -3,6 +3,7 @@ import moment from 'moment';
 import { useBillingPageBoot } from './BillingPageBoot';
 import { useUpgradeToGoCheckout } from './useUpgradeToGoCheckout';
 import { Box, Can, Group } from '@/components';
+import { App } from '@/constants/app';
 import { NS } from '@/constants/classes';
 
 /**
@@ -39,7 +40,7 @@ export function TrialStatus() {
             style={{ marginTop: '0.4rem', lineHeight: 1.6 }}
           >
             {isOnTrial
-              ? `You have ${daysLeft} ${dayLabel} left. Your trial ends on ${mainSubscription.trialEndsAtFormatted}. Upgrade to Go to keep using Bigcapital after your trial.`
+              ? `You have ${daysLeft} ${dayLabel} left. Your trial ends on ${mainSubscription.trialEndsAtFormatted}. Upgrade to Go to keep using ${App.app_name} after your trial.`
               : `Your trial ended on ${mainSubscription.trialEndsAtFormatted}. Subscribe to Go to keep making changes. Your data is safe and stays available to view.`}
           </Text>
         </Box>

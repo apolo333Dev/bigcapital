@@ -1,0 +1,9 @@
+{
+  "ar_sheet_name": "Resumen de antigüedad de cuentas por cobrar",
+  "ap_sheet_name": "Resumen de antigüedad de cuentas por pagar",
+  "customer_name": "Nombre del cliente",
+  "vendor_name": "Nombre del proveedor",
+  "current": "Vigente",
+  "total": "Total",
+  "and_over": "Y más"
+}

@@ -1,0 +1,4 @@
+{
+  "BANK_RECONCILIATION_ACCOUNT_INVALID": "La conciliación solo está disponible para cuentas bancarias.",
+  "BANK_RECONCILIATION_FOREIGN_CURRENCY_NOT_SUPPORTED": "La conciliación aún no es compatible con cuentas en moneda extranjera."
+}

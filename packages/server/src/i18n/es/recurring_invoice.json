@@ -1,0 +1,22 @@
+{
+  "field.profile_name": "Nombre del perfil",
+  "field.customer": "Cliente",
+  "field.reference_no": "N.º de referencia",
+  "field.frequency": "Frecuencia",
+  "field.frequency.day": "Día",
+  "field.frequency.week": "Semana",
+  "field.frequency.month": "Mes",
+  "field.frequency.year": "Año",
+  "field.repeat_interval": "Repetir cada",
+  "field.start_date": "Fecha de primera factura",
+  "field.end_date": "Fecha de finalización",
+  "field.max_occurrences": "Número máximo de repeticiones",
+  "field.next_invoice_date": "Próxima factura",
+  "field.last_invoice_date": "Última factura",
+  "field.status": "Estado",
+  "field.status.active": "Activa",
+  "field.status.paused": "Pausada",
+  "field.status.completed": "Completada",
+  "field.created_at": "Fecha de creación",
+  "field.amount": "Importe"
+}

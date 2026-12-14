@@ -1,5 +1,6 @@
 // @ts-nocheck
 import * as FF from 'fp-ts/function';
+import Cookies from 'js-cookie';
 import { find } from 'lodash';
 import moment from 'moment';
 import React from 'react';
@@ -11,22 +12,47 @@ import { AppIntlProvider } from './AppIntlProvider';
 import { withDashboardActions } from '@/containers/Dashboard/withDashboardActions';
 import { useSplashLoading } from '@/hooks/state';
 
-const SUPPORTED_LOCALES = [
+export const SUPPORTED_LOCALES = [
+  { name: 'Português', value: 'pt' },
+  { name: 'Español', value: 'es' },
   { name: 'English', value: 'en' },
   { name: 'العربية', value: 'ar' },
 ];
 
+const DEFAULT_LOCALE = import.meta.env.VITE_DEFAULT_LOCALE || 'pt';
+
 /**
- * Retrieve the current local.
+ * Safely reads the persisted locale value from browser localStorage.
+ */
+function getStoredLocale() {
+  try {
+    return window.localStorage.getItem('lang');
+  } catch {
+    return null;
+  }
+}
+
+/**
+ * Retrieve the current locale from URL, cookie, or localStorage, defaulting to VITE_DEFAULT_LOCALE or 'pt'.
  */
 function getCurrentLocal() {
-  let currentLocale = intl.determineLocale({
-    urlLocaleKey: 'lang',
-    cookieLocaleKey: 'locale',
-    localStorageLocaleKey: 'lang',
-  });
+  const urlLocale = new URLSearchParams(window.location.search).get('lang');
+  const cookieLocale = Cookies.get('locale');
+  const storageLocale = getStoredLocale();
+
+  let currentLocale =
+    urlLocale || cookieLocale || storageLocale
+      ? intl.determineLocale({
+          urlLocaleKey: 'lang',
+          cookieLocaleKey: 'locale',
+          localStorageLocaleKey: 'lang',
+        })
+      : DEFAULT_LOCALE;
+
   if (!find(SUPPORTED_LOCALES, { value: currentLocale })) {
-    currentLocale = 'en';
+    currentLocale = find(SUPPORTED_LOCALES, { value: DEFAULT_LOCALE })
+      ? DEFAULT_LOCALE
+      : 'pt';
   }
   return currentLocale;
 }
@@ -50,28 +76,35 @@ async function loadYupLocales(currentLocale) {
 }
 
 /**
- * Dynamically loads the moment.js locale bundle for the given locale.
+ * Dynamically loads the moment.js ES module locale bundle for the given locale.
  */
 async function loadMomentLocale(currentLocale) {
+  // Use the ES module locales under moment/dist/locale so Vite loads them into the app's Moment instance.
   if (currentLocale === 'ar') {
-    // Use the ES module locale so Vite loads it into the app's Moment instance.
     await import('moment/dist/locale/ar-ly');
+  } else if (currentLocale === 'pt') {
+    await import('moment/dist/locale/pt');
+  } else if (currentLocale === 'es') {
+    await import('moment/dist/locale/es');
   }
 }
 
 /**
- * Modifies the html document direction to RTl if it was rtl-language.
+ * Updates the html document language and direction attributes for the active locale.
  */
 function useDocumentDirectionModifier(locale, isRTL) {
   React.useEffect(() => {
-    if (isRTL) {
-      const htmlDocument = document.querySelector('html');
-      htmlDocument.setAttribute('dir', 'rtl');
+    const htmlDocument = document.querySelector('html');
+    if (htmlDocument) {
       htmlDocument.setAttribute('lang', locale);
+      htmlDocument.setAttribute('dir', isRTL ? 'rtl' : 'ltr');
     }
   }, [isRTL, locale]);
 }
 
+/**
+ * Maps an application locale code to its corresponding Moment.js locale identifier.
+ */
 function transformMomentLocale(currentLocale) {
   return currentLocale === 'ar' ? 'ar-ly' : currentLocale;
 }

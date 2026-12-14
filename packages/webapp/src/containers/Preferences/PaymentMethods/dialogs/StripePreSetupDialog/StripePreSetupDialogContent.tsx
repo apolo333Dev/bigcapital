@@ -4,6 +4,7 @@ import styled from 'styled-components';
 import { usePaymentMethodsBoot } from '../../PreferencesPaymentMethodsBoot';
 import { Stack } from '@/components';
 import { useDialogContext } from '@/components/Dialog/DialogProvider';
+import { App } from '@/constants/app';
 import { useDialogActions } from '@/hooks/state';
 import { CreditCard2Icon } from '@/icons/CreditCard2';
 import { DollarIcon } from '@/icons/Dollar';
@@ -36,7 +37,7 @@ export function StripePreSetupDialogContent() {
               <LayoutAutoIcon size={16} />
             </PaymentFeatureIcon>{' '}
             If you're already using Stripe, you can connect your Stripe account
-            to Bigcapital.
+            to {App.app_name}.
           </PaymentFeatureItem>
 
           <PaymentFeatureItem>

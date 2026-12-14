@@ -1,0 +1,18 @@
+{
+  "field.payment_date": "Data de Pagamento",
+  "field.payment_account": "Conta de Pagamento",
+  "field.amount": "Montante",
+  "field.currency_code": "Moeda",
+  "field.exchange_rate": "Taxa de Câmbio",
+  "field.reference_no": "N.º de Referência",
+  "field.description": "Descrição",
+  "field.line_description": "Descrição da Linha",
+  "field.published": "Publicada",
+  "field.categories": "Categorias",
+  "field.expense_account": "Conta de Despesa",
+  "field.publish": "Publicar",
+  "field.status": "Estado",
+  "field.status.draft": "Rascunho",
+  "field.status.published": "Publicada",
+  "field.created_at": "Criado em"
+}

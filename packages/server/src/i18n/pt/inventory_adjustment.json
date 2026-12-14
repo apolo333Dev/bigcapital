@@ -1,0 +1,14 @@
+{
+  "decrement": "Diminuição",
+  "increment": "Aumento",
+  "field.date": "Data do Ajustamento",
+  "field.type": "Tipo de Ajustamento",
+  "field.type.increment": "Aumento",
+  "field.type.decrement": "Diminuição",
+  "field.adjustment_account": "Conta de Ajustamento",
+  "field.reason": "Motivo",
+  "field.reference_no": "N.º de Referência",
+  "field.description": "Descrição",
+  "field.published_at": "Publicado em",
+  "field.created_at": "Criado em"
+}

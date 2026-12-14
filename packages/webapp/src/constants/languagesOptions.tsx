@@ -1,5 +1,7 @@
-import intl from 'react-intl-universal';
+import { SUPPORTED_LOCALES } from '@/components/AppIntlLoader';
 
-export const getLanguages = (): Array<{ name: string; value: string }> => [
-  { name: intl.get('english'), value: 'en' },
-];
+/**
+ * Returns the supported organization languages for selection in setup and preferences.
+ */
+export const getLanguages = (): Array<{ name: string; value: string }> =>
+  SUPPORTED_LOCALES;

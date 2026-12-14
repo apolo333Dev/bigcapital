@@ -129,3 +129,28 @@ gh pr edit <PR-NUMBER> --add-reviewer user1,user2
 - **Title format**: conventional commits (`feat(scope):`, `fix(scope):`, `chore:`, etc.).
 - **Target branch**: `develop` (not `main`).
 - **All PR content must be in English**.
+
+---
+
+## AURUM OS & EmprendeLabIA — Custom Fork Rules (MANDATORY)
+
+1. **Git & Branching Override:**
+   - Work **exclusively** on branch `aurum-os-prod` in `origin` (`apolo333Dev/bigcapital`).
+   - **NEVER** create Pull Requests or push to `upstream` (`bigcapitalhq/bigcapital`).
+   - Commit messages must still follow `commitlint` conventional commit rules (`feat(scope): ...`, `fix(scope): ...`).
+
+2. **White-Label & Multi-Brand Architecture:**
+   - A single codebase/Docker build must serve both **AURUM OS Financial** (client: *Oficina do Ouro*, Portugal) and **EmprendeLabIA Finance** (agency/clients).
+   - Never hardcode brand names, legal company names, or default languages in UI or PDFs. Always resolve via env vars:
+     - `VITE_APP_NAME` (default: `AURUM OS Financial`)
+     - `VITE_COMPANY_NAME` (default: `Oficina do Ouro`)
+     - `VITE_DEFAULT_LOCALE` (default: `pt`)
+   - Keep internal architectural flags/component names (e.g., `isBigcapitalCloud`) intact to avoid merge conflicts with `upstream`.
+
+3. **Localization (`pt-PT`, `es`, `en`, `ar`):**
+   - `pt` uses **European Portuguese (`pt-PT`)** accounting terminology aligned with Portuguese SNC / TOC Online (*Fatura*, *Recibo*, *Fornecedor*, *Cliente*, *Plano de Contas*, *Balancete*, *Demonstração de Resultados*, *Balanço*, *Fluxo de Caixa*, *Lançamento Manual*, *Taxa de IVA*, *Armazém*).
+   - Every new translation key added to `packages/webapp/src/lang/en/` or `packages/server/src/i18n/en/` must be mirrored in `pt` and `es` with identical `{placeholders}`.
+
+4. **System Boundaries (Read-Only Legacy Systems):**
+   - This repository is the Euro (`€`) double-entry accounting core.
+   - **NEVER** add direct database connections or write operations to legacy **Data Líder (Firebird)** or **IONIX (SQL Server)**. All external data ingestion (Conta-Metal dual ledger, retail gold assay adjustments, payroll summaries) arrives via REST API orchestrated by `n8n` and `Fibery`.

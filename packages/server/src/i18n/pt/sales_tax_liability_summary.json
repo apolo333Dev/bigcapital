@@ -1,0 +1,9 @@
+{
+  "sheet_name": "Resumo de Responsabilidade de IVA sobre Vendas",
+  "total": "Total",
+  "tax_name": "Nome do Imposto",
+  "tax_percentage": "Percentagem de Imposto",
+  "taxable_amount": "Base Tributável",
+  "collected_tax": "Imposto Cobrado",
+  "tax_amount": "Montante de Imposto"
+}

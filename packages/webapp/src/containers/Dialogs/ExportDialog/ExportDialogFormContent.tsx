@@ -6,6 +6,7 @@ import React from 'react';
 import { ExportResources } from './constants';
 import type { WithDialogActionsProps } from '@/containers/Dialog/withDialogActions';
 import { FFormGroup, FRadioGroup, FSelect, Group } from '@/components';
+import { App } from '@/constants/app';
 import { NS } from '@/constants/classes';
 import { DialogsName } from '@/constants/dialogs';
 import { withDialogActions } from '@/containers/Dialog/withDialogActions';
@@ -29,7 +30,7 @@ function ExportDialogFormContentRoot({
     <Form>
       <x.div p="20px">
         <x.p className={`${NS}-text-muted`} mb="1.2rem">
-          You can export data from Bigcapital in CSV or XLSX format
+          You can export data from {App.app_name} in CSV or XLSX format
         </x.p>
 
         <FFormGroup name={'resource'} label={'Select Resource'}>

@@ -1,9 +1,9 @@
 {
-  "short_name": "React App",
-  "name": "Create React App Sample",
+  "short_name": "AURUM OS",
+  "name": "AURUM OS Financial",
   "icons": [
     {
-      "src": "favicon.ico",
+      "src": "favicons/favicon-32.ico",
       "sizes": "64x64 32x32 24x24 16x16",
       "type": "image/x-icon"
     },
@@ -20,6 +20,6 @@
   ],
   "start_url": ".",
   "display": "standalone",
-  "theme_color": "#000000",
+  "theme_color": "#C5A059",
   "background_color": "#ffffff"
 }

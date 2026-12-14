@@ -1,0 +1,18 @@
+{
+  "operating_activities": "ACTIVIDADES DE OPERACIÓN",
+  "net_income": "Resultado neto",
+  "operating_accounts": "Ajustes al resultado neto por actividades de operación.",
+  "net_cash_operating": "Efectivo neto provisto por actividades de operación",
+  "investment_activities": "ACTIVIDADES DE INVERSIÓN",
+  "net_cash_investing": "Efectivo neto provisto por actividades de inversión",
+  "financial_activities": "ACTIVIDADES DE FINANCIACIÓN",
+  "net_cash_financing": "Efectivo neto provisto por actividades de financiación",
+  "cash_beginning_period": "Efectivo al inicio del período",
+  "net_cash_increase": "AUMENTO NETO DE EFECTIVO EN EL PERÍODO",
+  "cash_end_period": "EFECTIVO AL FINAL DEL PERÍODO",
+  "account_name": "Nombre de la cuenta",
+  "total": "Total",
+  "sheet_name": "Estado de flujo de efectivo",
+  "from_date": "Desde",
+  "to_date": "Hasta"
+}

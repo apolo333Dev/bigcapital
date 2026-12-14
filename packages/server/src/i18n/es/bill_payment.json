@@ -1,0 +1,19 @@
+{
+  "field.vendor": "Proveedor",
+  "field.payment_date": "Fecha de pago",
+  "field.payment_number": "N.º de pago",
+  "field.payment_account": "Cuenta de pago",
+  "field.exchange_rate": "Tipo de cambio",
+  "field.note": "Nota",
+  "field.reference": "Referencia",
+  "field.entries": "Líneas",
+  "field.entries.bill": "Factura de compra",
+  "field.entries.payment_amount": "Importe del pago",
+  "field.amount": "Importe",
+  "field.due_amount": "Importe adeudado",
+  "field.reference_no": "N.º de referencia",
+  "field.description": "Descripción",
+  "field.created_at": "Fecha de creación",
+  "field.payment_number_hint": "El número de pago debe ser único.",
+  "field.bill_hint": "Coincide con el número de la factura de compra."
+}

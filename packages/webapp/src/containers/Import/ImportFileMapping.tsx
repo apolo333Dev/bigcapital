@@ -12,6 +12,7 @@ import { EntityColumnField, useImportFileContext } from './ImportFileProvider';
 import type { ImportFileMappingFormValues } from './_types';
 import { Box, FSelect, Group, Hint } from '@/components';
 import { CLASSES } from '@/constants';
+import { App } from '@/constants/app';
 import { NS } from '@/constants/classes';
 
 export function ImportFileMapping() {
@@ -22,8 +23,8 @@ export function ImportFileMapping() {
       <ImportFileMappingForm>
         <ImportFileContainer>
           <p>
-            Review and map the column headers in your csv/xlsx file with the
-            Bigcapital fields.
+            Review and map the column headers in your csv/xlsx file with the{' '}
+            {App.app_name} fields.
           </p>
 
           {entityColumns.map((entityColumn) => (
@@ -59,7 +60,7 @@ function ImportFileMappingGroup({
       <table className={clsx(`${NS}-html-table`, styles.table)}>
         <thead>
           <tr>
-            <th className={styles.label}>Bigcapital Fields</th>
+            <th className={styles.label}>{App.app_name} Fields</th>
             <th className={styles.field}>Sheet Column Headers</th>
           </tr>
         </thead>

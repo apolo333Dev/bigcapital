@@ -4,6 +4,7 @@ import clsx from 'classnames';
 import { lighten } from 'polished';
 import styles from './PaymentPortal.module.scss';
 import { Box, Group, Stack } from '@/components';
+import { App } from '@/constants/app';
 import { NS } from '@/constants/classes';
 
 export interface PaymentPageProps {
@@ -114,12 +115,22 @@ export function InvoicePaymentPage({
   payInvoiceButtonProps,
 
   // # Buy note
-  buyNote = 'By confirming your payment, you allow Bigcapital Technology, Inc. to charge you for this payment and save your payment information in accordance with their terms.',
+  buyNote,
 
   // # Copyright
-  copyrightText = `© 2024 Bigcapital Technology, Inc. <br /> All rights reserved.`,
+  copyrightText,
   classNames,
 }: PaymentPageProps) {
+  const legalEntityName = organizationName || App.company_name;
+  const resolvedBuyNote =
+    buyNote !== undefined
+      ? buyNote
+      : `By confirming your payment, you allow ${legalEntityName} to charge you for this payment and save your payment information in accordance with their terms.`;
+  const resolvedCopyrightText =
+    copyrightText !== undefined
+      ? copyrightText
+      : `© ${new Date().getFullYear()} ${legalEntityName}. <br /> All rights reserved.`;
+
   return (
     <Box className={clsx(styles.root, classNames?.root)}>
       <Stack spacing={0} className={styles.body}>
@@ -237,9 +248,9 @@ export function InvoicePaymentPage({
           )}
         </Stack>
 
-        {buyNote && (
+        {resolvedBuyNote && (
           <Text className={clsx(Classes.TEXT_MUTED, styles.buyNote)}>
-            {buyNote}
+            {resolvedBuyNote}
           </Text>
         )}
       </Stack>
@@ -247,11 +258,11 @@ export function InvoicePaymentPage({
       <Stack spacing={18} className={styles.footer}>
         <Box dangerouslySetInnerHTML={{ __html: organizationAddress }}></Box>
 
-        {copyrightText && (
+        {resolvedCopyrightText && (
           <Stack
             spacing={0}
             className={styles.footerText}
-            dangerouslySetInnerHTML={{ __html: copyrightText }}
+            dangerouslySetInnerHTML={{ __html: resolvedCopyrightText }}
           ></Stack>
         )}
       </Stack>

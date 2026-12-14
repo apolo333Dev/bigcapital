@@ -4,6 +4,7 @@ import clsx from 'classnames';
 import styles from './PaymentPortal.module.scss';
 import { usePaymentPortalBoot } from './PaymentPortalBoot';
 import { AppToaster, Box, Group, Stack } from '@/components';
+import { App } from '@/constants/app';
 import { NS } from '@/constants/classes';
 import { DRAWERS } from '@/constants/drawers';
 import {
@@ -62,6 +63,9 @@ export function PaymentPortal() {
         });
       });
   };
+
+  const companyName = sharableLinkMeta?.organization?.name || App.company_name;
+  const currentYear = new Date().getFullYear();
 
   return (
     <Box className={styles.root} my={'40px'} mx={'auto'}>
@@ -197,9 +201,9 @@ export function PaymentPortal() {
         </Stack>
 
         <Text className={clsx(Classes.TEXT_MUTED, styles.buyNote)}>
-          By confirming your payment, you allow Bigcapital Technology, Inc. to
-          charge you for this payment and save your payment information in
-          accordance with their terms.
+          By confirming your payment, you allow {companyName} to charge you for
+          this payment and save your payment information in accordance with
+          their terms.
         </Text>
       </Stack>
 
@@ -211,7 +215,7 @@ export function PaymentPortal() {
         ></Box>
 
         <Stack spacing={0} className={styles.footerText}>
-          © 2024 Bigcapital Technology, Inc.
+          © {currentYear} {companyName}.
           <br />
           All rights reserved.
         </Stack>

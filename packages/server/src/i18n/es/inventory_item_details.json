@@ -1,0 +1,15 @@
+{
+  "sheet_name": "Detalle de artículos de inventario",
+  "opening_balance": "Saldo inicial",
+  "closing_balance": "Saldo final",
+  "date": "Fecha",
+  "transaction_type": "Tipo de transacción",
+  "transaction_number": "N.º de transacción",
+  "quantity": "Cantidad",
+  "rate": "Precio unitario",
+  "total": "Total",
+  "value": "Valor",
+  "profit_margin": "Margen de beneficio",
+  "running_quantity": "Cantidad acumulada",
+  "running_value": "Valor acumulado"
+}

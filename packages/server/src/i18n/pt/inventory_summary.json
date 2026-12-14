@@ -1,0 +1,8 @@
+{
+  "sheet_name": "Resumo de Inventário",
+  "item_name": "Nome do Artigo",
+  "opening_stock": "Stock Inicial",
+  "quantity_in": "Quantidade de Entrada",
+  "quantity_out": "Quantidade de Saída",
+  "closing_stock": "Stock Final"
+}

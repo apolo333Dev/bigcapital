@@ -1,5 +1,7 @@
+import { App } from '@/constants/app';
+
 export const defaultCreditNoteMailReceiptProps = {
-  companyName: 'Bigcapital Technology, Inc.',
+  companyName: App.company_name,
   companyLogoUri: ' ',
 
   total: '$1,000.00',
@@ -14,5 +16,5 @@ Please find your credit note # CN-0001 for $1,000.00 attached to this email.
 If you have any questions, please let us know.
 
 Thanks,
-Bigcapital`,
+${App.company_name}`,
 };

@@ -1,0 +1,7 @@
+{
+  "sheet_name": "Vendas por Artigos",
+  "item_name": "Nome do artigo",
+  "sold_quantity": "Quantidade vendida",
+  "sold_amount": "Montante vendido",
+  "average_price": "Preço médio"
+}

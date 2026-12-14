@@ -23,6 +23,21 @@ RUN pnpm install --frozen-lockfile
 # Copy source code for webapp and dependencies
 COPY --chown=node:node ./packages/webapp ./packages/webapp
 
+# White-label build arguments for multi-brand Vite builds
+ARG VITE_APP_NAME="AURUM OS Financial"
+ARG VITE_COMPANY_NAME="Oficina do Ouro"
+ARG VITE_DEFAULT_LOCALE="pt"
+ARG VITE_APP_URL=""
+ARG VITE_DOCS_URL=""
+ARG VITE_SUPPORT_URL=""
+
+ENV VITE_APP_NAME=$VITE_APP_NAME \
+    VITE_COMPANY_NAME=$VITE_COMPANY_NAME \
+    VITE_DEFAULT_LOCALE=$VITE_DEFAULT_LOCALE \
+    VITE_APP_URL=$VITE_APP_URL \
+    VITE_DOCS_URL=$VITE_DOCS_URL \
+    VITE_SUPPORT_URL=$VITE_SUPPORT_URL
+
 # Build webapp package
 RUN pnpm run build:webapp
 

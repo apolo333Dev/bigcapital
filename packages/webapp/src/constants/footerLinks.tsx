@@ -1,24 +1,30 @@
 import intl from 'react-intl-universal';
+import { App } from '@/constants/app';
 
-export const getFooterLinks = (): Array<{ title: string; link: string }> => [
-  {
-    title: intl.get('blog'),
-    link: 'https://docs.bigcapital.ly/blog',
-  },
-  {
-    title: intl.get('community'),
-    link: 'https://discord.com/invite/c8nPBJafeb',
-  },
-  {
-    title: intl.get('support'),
-    link: 'https://discord.com/invite/c8nPBJafeb',
-  },
-  {
-    title: intl.get('docs'),
-    link: 'https://docs.bigcapital.ly',
-  },
-  {
-    title: 'Bigcapital',
-    link: 'http://bigcapital.ly',
-  },
-];
+/**
+ * Returns the white-label footer links configured via environment variables.
+ */
+export const getFooterLinks = (): Array<{ title: string; link: string }> => {
+  const links: Array<{ title: string; link: string }> = [];
+
+  if (import.meta.env.VITE_DOCS_URL) {
+    links.push({
+      title: intl.get('docs'),
+      link: import.meta.env.VITE_DOCS_URL,
+    });
+  }
+
+  if (import.meta.env.VITE_SUPPORT_URL) {
+    links.push({
+      title: intl.get('support'),
+      link: import.meta.env.VITE_SUPPORT_URL,
+    });
+  }
+
+  links.push({
+    title: App.app_name,
+    link: import.meta.env.VITE_APP_URL || '/',
+  });
+
+  return links;
+};

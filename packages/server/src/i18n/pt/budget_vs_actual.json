@@ -1,0 +1,9 @@
+{
+  "sheet_name": "Orçamento vs. real",
+  "account_name": "Nome da conta",
+  "budget": "Orçamentado",
+  "actual": "Real",
+  "difference": "Diferença",
+  "difference_percentage": "Dif. %",
+  "total": "Total"
+}

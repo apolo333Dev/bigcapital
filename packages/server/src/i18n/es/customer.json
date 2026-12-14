@@ -1,0 +1,15 @@
+{
+  "type.business": "Empresa",
+  "type.individual": "Particular",
+  "field.first_name": "Nombre",
+  "field.last_name": "Apellidos",
+  "field.display_name": "Nombre visible",
+  "field.email": "Correo electrónico",
+  "field.work_phone": "Teléfono del trabajo",
+  "field.personal_phone": "Teléfono personal",
+  "field.company_name": "Nombre de la empresa",
+  "field.website": "Sitio web",
+  "field.opening_balance": "Saldo inicial",
+  "field.opening_balance_at": "Fecha del saldo inicial",
+  "field.currency": "Moneda"
+}

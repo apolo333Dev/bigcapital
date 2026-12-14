@@ -1,0 +1,7 @@
+{
+  "sheet_name": "Compras por artículos",
+  "item_name": "Nombre del artículo",
+  "quantity_purchased": "Cantidad comprada",
+  "purchase_amount": "Importe de compra",
+  "average_price": "Precio promedio"
+}

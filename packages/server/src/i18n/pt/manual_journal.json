@@ -1,0 +1,12 @@
+{
+  "field.date": "Data",
+  "field.journal_number": "N.º do Lançamento",
+  "field.reference": "N.º de Referência",
+  "field.journal_type": "Tipo de Lançamento",
+  "field.amount": "Montante",
+  "field.description": "Descrição",
+  "field.currency": "Moeda",
+  "field.exchange_rate": "Taxa de Câmbio",
+  "field.status": "Estado",
+  "field.created_at": "Criado em"
+}

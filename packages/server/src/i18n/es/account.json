@@ -1,0 +1,21 @@
+{
+  "field.name": "Nombre de la cuenta",
+  "field.description": "Descripción",
+  "field.slug": "Identificador de cuenta",
+  "field.code": "Código de cuenta",
+  "field.code_hint": "Número único para identificar la cuenta.",
+  "field.root_type": "Tipo raíz",
+  "field.normal": "Naturaleza de la cuenta",
+  "field.normal.credit": "Crédito",
+  "field.normal.debit": "Débito",
+  "field.type": "Tipo",
+  "field.active": "Activa",
+  "field.currency": "Moneda",
+  "field.balance": "Saldo",
+  "field.bank_balance": "Saldo bancario",
+  "field.parent_account": "Cuenta principal",
+  "field.created_at": "Fecha de creación",
+  "field.account_hint": "Coincide con el nombre o código de la cuenta.",
+  "accounts_receivable.currency": "Cuentas por cobrar ({currency})",
+  "accounts_payable.currency": "Cuentas por pagar ({currency})"
+}

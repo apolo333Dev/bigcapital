@@ -1,5 +1,7 @@
+import { App } from '@/constants/app';
+
 export const defaultEstimateMailReceiptProps = {
-  companyName: 'Bigcapital Technology, Inc.',
+  companyName: App.company_name,
   companyLogoUri: ' ',
 
   total: '$1,000.00',
@@ -19,5 +21,5 @@ From your online payment page you can print a PDF or view your outstanding bills
 If you have any questions, please let us know.
 
 Thanks,
-Bigcapital`,
+${App.company_name}`,
 };

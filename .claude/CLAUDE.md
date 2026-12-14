@@ -11,3 +11,6 @@ nvm use
 ## Package Manager
 
 Use `pnpm` for this project.
+
+## Project Context
+See @../AGENTS.md for full repository and AURUM OS fork guidelines.

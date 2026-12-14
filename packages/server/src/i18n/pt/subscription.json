@@ -1,0 +1,8 @@
+{
+  "status.canceled": "Cancelada",
+  "status.active": "Ativa",
+  "status.inactive": "Inativa",
+  "status.expired": "Expirada",
+  "status.on_trial": "Em Período Experimental",
+  "status.past_due": "Em Atraso"
+}

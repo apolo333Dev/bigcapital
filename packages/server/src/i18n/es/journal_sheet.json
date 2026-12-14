@@ -1,0 +1,10 @@
+{
+  "date": "Fecha",
+  "transaction_type": "Tipo de transacción",
+  "transaction_number": "N.º",
+  "description": "Descripción",
+  "account_code": "Cód. cuenta",
+  "account_name": "Cuenta",
+  "debit": "Débito",
+  "credit": "Crédito"
+}

@@ -1,0 +1,19 @@
+{
+  "field.customer": "Cliente",
+  "field.payment_date": "Data de Pagamento",
+  "field.amount": "Montante",
+  "field.reference_no": "N.º de Referência",
+  "field.deposit_account": "Conta de Depósito",
+  "field.payment_receive_no": "N.º de Pagamento",
+  "field.statement": "Extrato",
+  "field.entries": "Linhas",
+  "field.exchange_rate": "Taxa de Câmbio",
+  "field.invoice": "Fatura",
+  "field.entries.payment_amount": "Montante do Pagamento",
+  "field.created_at": "Criado em",
+  "field.payment_no_hint": "O número de pagamento deve ser único.",
+  "field.invoice_hint": "Corresponde ao número da fatura.",
+  "mail.total": "Total",
+  "mail.subtotal": "Subtotal",
+  "mail.payment_number": "Pagamento N.º {paymentNumber}"
+}

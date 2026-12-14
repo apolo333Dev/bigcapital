@@ -1,0 +1,14 @@
+{
+  "sheet_name": "Libro mayor",
+  "date": "Fecha",
+  "account_name": "Nombre de la cuenta",
+  "transaction_type": "Tipo de transacción",
+  "transaction_number": "N.º de transacción",
+  "description": "Descripción",
+  "credit": "Crédito",
+  "debit": "Débito",
+  "amount": "Importe",
+  "running_balance": "Saldo acumulado",
+  "opening_balance": "Saldo inicial",
+  "closing_balance_for": "Saldo final de {accountName}"
+}

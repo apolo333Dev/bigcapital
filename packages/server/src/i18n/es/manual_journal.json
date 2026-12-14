@@ -1,0 +1,12 @@
+{
+  "field.date": "Fecha",
+  "field.journal_number": "N.º de asiento",
+  "field.reference": "N.º de referencia",
+  "field.journal_type": "Tipo de asiento",
+  "field.amount": "Importe",
+  "field.description": "Descripción",
+  "field.currency": "Moneda",
+  "field.exchange_rate": "Tipo de cambio",
+  "field.status": "Estado",
+  "field.created_at": "Fecha de creación"
+}

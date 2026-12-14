@@ -2,6 +2,7 @@ import { useMemo } from 'react';
 import styled from 'styled-components';
 import { useAccountTransactionsContext } from './AccountTransactionsProvider';
 import { ContentTabs } from '@/components/ContentTabs/ContentTabs';
+import { App } from '@/constants/app';
 
 const AccountContentTabs = styled(ContentTabs)`
   margin: 15px 15px 0 15px;
@@ -48,7 +49,7 @@ export function AccountTransactionsFilterTabs() {
       <ContentTabs.Tab
         id="all"
         title={'All Transactions'}
-        description={'In Bigcapital'}
+        description={`In ${App.app_name}`}
       />
     </AccountContentTabs>
   );

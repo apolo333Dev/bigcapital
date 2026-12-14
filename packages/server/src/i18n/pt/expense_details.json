@@ -1,0 +1,17 @@
+{
+  "sheet_name": "Detalhes de Despesas",
+  "date": "Data",
+  "transactionType": "Tipo de Transação",
+  "transactionNumber": "Número de Transação",
+  "referenceNumber": "N.º de Referência",
+  "category": "Categoria",
+  "paidThrough": "Pago Através de",
+  "amount": "Montante",
+  "total": "Total",
+  "all_dates": "Todas as datas",
+  "date_range": "De {fromDate} até {toDate}",
+  "from_date": "De {fromDate}",
+  "to_date": "Até {toDate}",
+  "invalid_range": "A data de fim deve ser igual ou posterior à data de início.",
+  "filename": "detalhes-despesas"
+}

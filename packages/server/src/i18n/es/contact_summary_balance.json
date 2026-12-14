@@ -1,0 +1,7 @@
+{
+  "customer_sheet_name": "Resumen de saldos de clientes",
+  "vendor_sheet_name": "Resumen de saldos de proveedores",
+  "account_name": "Nombre de la cuenta",
+  "total": "Total",
+  "percentage_column": "% de la columna"
+}

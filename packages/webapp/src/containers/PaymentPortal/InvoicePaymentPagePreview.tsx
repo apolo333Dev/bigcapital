@@ -1,8 +1,12 @@
 import { InvoicePaymentPage, PaymentPageProps } from './PaymentPage';
+import { App } from '@/constants/app';
 
 export interface InvoicePaymentPagePreviewProps
   extends Partial<PaymentPageProps> {}
 
+/**
+ * Renders a sample preview of the customer invoice payment page using the configured company name.
+ */
 export function InvoicePaymentPagePreview(
   props: InvoicePaymentPagePreviewProps,
 ) {
@@ -14,7 +18,7 @@ export function InvoicePaymentPagePreview(
       subtotal={'$1,000.00'}
       dueAmount={'$1,000.00'}
       customerName={'Ahmed Bouhuolia'}
-      organizationName={'Bigcapital Technology, Inc.'}
+      organizationName={App.company_name}
       invoiceNumber={'INV-000001'}
       companyLogoUri={' '}
       organizationAddress={' '}

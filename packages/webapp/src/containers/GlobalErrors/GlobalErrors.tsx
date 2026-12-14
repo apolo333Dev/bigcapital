@@ -6,6 +6,7 @@ import { withGlobalErrorsActions } from './withGlobalErrorsActions';
 import type { WithGlobalErrorsProps } from './withGlobalErrors';
 import type { WithGlobalErrorsActionsProps } from './withGlobalErrorsActions';
 import { AppToaster } from '@/components';
+import { App } from '@/constants/app';
 
 let toastKeySomethingWrong: string | undefined;
 let toastKeySessionExpired: string | undefined;
@@ -86,7 +87,7 @@ function GlobalErrorsInner({
   }
   if (globalErrors.subscriptionInactive) {
     AppToaster.show({
-      message: `You can't add new data to Bigcapital because your subscription is inactive. Make sure your billing information is up-to-date from Preferences > Billing page.`,
+      message: `You can't add new data to ${App.app_name} because your subscription is inactive. Make sure your billing information is up-to-date from Preferences > Billing page.`,
       intent: Intent.DANGER,
       onDismiss: () => {
         globalErrorsSet({ subscriptionInactive: undefined });

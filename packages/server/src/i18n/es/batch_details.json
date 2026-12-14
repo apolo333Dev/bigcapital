@@ -1,0 +1,16 @@
+{
+  "sheet_name": "Informe de detalle de lotes",
+  "item_name": "Nombre del artículo",
+  "batch_number": "Número de lote",
+  "batch_ref": "Ref. de lote",
+  "batch_status": "Estado del lote",
+  "manufactured_date": "Fecha de fabricación",
+  "expiry_date": "Fecha de caducidad",
+  "quantity_in": "Cantidad entrada",
+  "quantity_out": "Cantidad salida",
+  "quantity_on_hand": "Cantidad disponible",
+  "status_active": "Activo",
+  "status_expiring_soon": "Próximo a caducar",
+  "status_expired": "Caducado",
+  "status_depleted": "Agotado"
+}

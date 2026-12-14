@@ -1,0 +1,19 @@
+{
+  "field.first_name": "Nome Próprio",
+  "field.last_name": "Apelido",
+  "field.display_name": "Nome de Apresentação",
+  "field.email": "Email",
+  "field.work_phone": "Telefone Profissional",
+  "field.personal_phone": "Telefone Pessoal",
+  "field.company_name": "Nome da Empresa",
+  "field.website": "Website",
+  "field.opening_balance": "Saldo inicial",
+  "field.opening_balance_at": "Saldo inicial em",
+  "field.currency": "Moeda",
+  "field.created_at": "Criado em",
+  "field.balance": "Saldo",
+  "field.note": "Nota",
+  "field.status": "Estado",
+  "field.status.overdue": "Vencida",
+  "field.status.unpaid": "Por Pagar"
+}

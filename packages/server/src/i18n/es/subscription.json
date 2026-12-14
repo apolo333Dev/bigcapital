@@ -1,0 +1,8 @@
+{
+  "status.canceled": "Cancelada",
+  "status.active": "Activa",
+  "status.inactive": "Inactiva",
+  "status.expired": "Expirada",
+  "status.on_trial": "En período de prueba",
+  "status.past_due": "Pago vencido"
+}

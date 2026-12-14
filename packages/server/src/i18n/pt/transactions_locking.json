@@ -1,0 +1,9 @@
+{
+  "module.sales.label": "Vendas",
+  "module.purchases.label": "Compras",
+  "module.financial.label": "Financeiro",
+  "module.all_transactions": "Todas as transações",
+  "module.sales.desc": "Faturas de venda, recibos, notas de crédito, recebimentos de clientes e saldos iniciais de clientes.",
+  "module.purchases.desc": "Faturas de compra, pagamentos a fornecedores, notas de crédito de fornecedores e saldos iniciais de fornecedores.",
+  "module.financial.desc": "Lançamentos manuais, despesas e ajustamentos de inventário."
+}

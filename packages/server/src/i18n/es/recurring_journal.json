@@ -1,0 +1,21 @@
+{
+  "field.profile_name": "Nombre del perfil",
+  "field.reference": "Referencia",
+  "field.frequency": "Frecuencia",
+  "field.frequency.day": "Día",
+  "field.frequency.week": "Semana",
+  "field.frequency.month": "Mes",
+  "field.frequency.year": "Año",
+  "field.repeat_interval": "Repetir cada",
+  "field.start_date": "Fecha de inicio",
+  "field.end_date": "Fecha de finalización",
+  "field.max_occurrences": "Número máximo de repeticiones",
+  "field.next_journal_date": "Próximo asiento",
+  "field.last_journal_date": "Último asiento",
+  "field.status": "Estado",
+  "field.status.active": "Activo",
+  "field.status.paused": "Pausado",
+  "field.status.completed": "Completado",
+  "field.created_at": "Fecha de creación",
+  "field.amount": "Importe"
+}

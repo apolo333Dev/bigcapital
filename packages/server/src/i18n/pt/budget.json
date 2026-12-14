@@ -1,0 +1,9 @@
+{
+  "field": {
+    "name": "Nome",
+    "description": "Descrição",
+    "from_date": "Data de início",
+    "to_date": "Data de fim",
+    "created_at": "Criado em"
+  }
+}
