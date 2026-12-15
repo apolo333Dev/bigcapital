@@ -2,12 +2,26 @@ import * as XLSX from 'xlsx';
 import { first } from 'lodash';
 
 /**
- * Parses the given sheet buffer to workbook.
+ * Parses the given sheet buffer to workbook with UTF-8 detection for CSV/text files.
  * @param {Buffer} buffer
  * @returns {XLSX.WorkBook}
  */
 export function parseWorkbook(buffer: Buffer): XLSX.WorkBook {
-  return XLSX.read(buffer, { type: 'buffer', raw: true });
+  const isXlsx = buffer.length >= 2 && buffer[0] === 0x50 && buffer[1] === 0x4b;
+  const isXls = buffer.length >= 2 && buffer[0] === 0xd0 && buffer[1] === 0xcf;
+
+  if (isXlsx || isXls) {
+    return XLSX.read(buffer, { type: 'buffer', raw: true });
+  }
+
+  let text: string;
+  try {
+    text = new TextDecoder('utf-8', { fatal: true }).decode(buffer);
+  } catch {
+    text = new TextDecoder('windows-1252').decode(buffer);
+  }
+
+  return XLSX.read(text.replace(/^\uFEFF/, ''), { type: 'string', raw: true });
 }
 
 /**
@@ -36,8 +50,6 @@ export function parseFirstSheet(buffer: Buffer): XLSX.WorkSheet {
  * @returns {Array<string>}
  */
 export function extractSheetColumns(worksheet: XLSX.WorkSheet): Array<string> {
-  // By default, sheet_to_json scans the first row and uses the values as headers.
-  // With the header: 1 option, the function exports an array of arrays of values.
   const sheetCells = XLSX.utils.sheet_to_json(worksheet, { header: 1 });
   const sheetCols = first(sheetCells) as Array<string>;
 
